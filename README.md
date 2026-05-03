@@ -36,9 +36,6 @@ Original data: 1-min BTC/USD intervals. Resample to daily for analysis. Ensure s
 - Explore deep learning (LSTM, Transformers).
 - Real-time deployment.
 
-## License
-MIT License
-
 ## References
 - [1] Hafid et al., "Cryptocurrency price forecasting using XGBoost", arXiv:2407.11786
 - [2] Nakamoto, "Bitcoin: A peer-to-peer electronic cash system"
